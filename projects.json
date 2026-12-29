@@ -890,6 +890,12 @@
       "description": "Parses, formats and compares IPv4 and IPv6 addresses and subnets."
     },
     {
+      "name": "blood-instructor",
+      "category": "Libraries",
+      "url": "https://github.com/Zul-Qarnain/blood-instructor",
+      "description": "Structured extraction library for Blood agents that validates OpenAI-compatible model JSON replies against a schema and retries with the exact validation errors."
+    },
+    {
       "name": "blood-kernels",
       "category": "Libraries",
       "url": "https://github.com/atbender/blood-kernels",
